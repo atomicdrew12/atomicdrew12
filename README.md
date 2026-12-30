@@ -22,6 +22,7 @@ Navy veteran moving into cybersecurity and GRC. I hold **CompTIA Security+** and
 |---|---|
 | [Black Diamen Sentinel](https://github.com/atomicdrew12/blackdiamen-sentinel) | Watches a Mac's live network connections and rates them SHIELD HOLDING / CRACK DETECTED / BREACH. |
 | [Black Diamen Fraud Radar](https://github.com/atomicdrew12/blackdiamen-fraud-radar) | Reads FBI, LA County and CA AG fraud alerts and ranks scams by how close they are to home. |
+| [Black Diamen Phish Scanner](https://github.com/atomicdrew12/blackdiamen-phish-scanner) | Checks emails and links for scam signs and rates them DIAMOND CLEAR / CLOUDED / SHATTERED. |
 | [Black Diamen Agent Hunter](https://github.com/atomicdrew12/failed-login-analyzer/blob/main/agent_hunter.py) | Catches AI attack agents in web server logs. |
 
 ### 🧰 Tools I use
